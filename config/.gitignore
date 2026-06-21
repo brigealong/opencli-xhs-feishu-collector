@@ -1,0 +1,2 @@
+# The real config holds environment-specific Feishu identifiers; keep it local.
+feishu.config.json

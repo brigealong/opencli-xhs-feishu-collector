@@ -1,0 +1,4 @@
+interface:
+  display_name: "XHS OpenCLI Feishu Executor (Portable)"
+  short_description: "Portable OpenCLI XHS capture to Feishu Bitable (config-driven)"
+  default_prompt: "Use $xhs-executor-opencli-feishu-portable to collect XHS links, keywords, or user IDs with opencli and sync the records to Feishu. First confirm config/feishu.config.json is filled in."

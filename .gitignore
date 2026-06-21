@@ -1,0 +1,11 @@
+# Local, environment-specific config — points at your private Feishu base. Never commit.
+config/feishu.config.json
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# OS noise
+.DS_Store
+Thumbs.db

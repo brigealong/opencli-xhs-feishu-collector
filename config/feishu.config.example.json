@@ -1,0 +1,21 @@
+{
+  "$comment": "Copy this file to feishu.config.json (same dir). You only need to set `profile` (this authorizes the agent to call lark-cli as that identity). Leave base_token/content_table_id as placeholders - the agent discovers them from the table name/link you give it, you confirm once, and it caches them here for next time. See SKILL.md Step 0. feishu.config.json is gitignored - do not commit it.",
+  "profile": "<your-lark-cli-profile-id>",
+  "base_token": "<agent-fills-after-you-confirm>",
+  "content_table_id": "<agent-fills-after-you-confirm>",
+  "default_identity": "user",
+  "lark_cli_no_proxy": true,
+  "field_names": {
+    "record_key": "记录键",
+    "note_id": "noteId",
+    "note_url": "笔记链接",
+    "title": "正文标题",
+    "body": "正文内容",
+    "keywords": "关键词",
+    "cover_ocr": "封面OCR文字",
+    "format": "体裁",
+    "hot_comments": "热门评论",
+    "captured_at": "采集时间",
+    "cover_attachment": "封面图"
+  }
+}
